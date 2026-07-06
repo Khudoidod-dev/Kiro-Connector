@@ -21,7 +21,7 @@
 
 <br>
 
-[📢 Канал](https://t.me/tajgroup_official) · [💬 Группа](https://t.me/tajgroup_chat) · [🛒 Магазин](https://t.me/tajgroup_shop_bot) · [🛟 Поддержка](https://t.me/tajgroup_ru) · [🌐 Сайт](https://tajgroup.ru)
+[📢 Канал](https://t.me/tajgroup_official) · [💬 Группа](https://t.me/tajgroup_chat) · [🤖 Бот](https://t.me/TAJGROUP_License_bot) · [🛟 Поддержка](https://t.me/tajgroup_ru) · [🌐 Сайт](https://tajgroup.ru)
 
 <br>
 
@@ -110,7 +110,7 @@ Refresh token обновляется автоматически при подк�
 
 Используй **[TAJGROUP Kiro Manager](https://github.com/Khudoidod-dev/TAJGROUP-Kiro-Manager)** — полноценный менеджер аккаунтов Kiro с мультиаккаунтом, прокси, статистикой и многим другим.
 
-Или получи аккаунт через нашего бота: [@tajgroupkirobot](https://t.me/tajgroupkirobot)
+Или получи аккаунт через нашего бота: [@TAJGROUP_License_bot](https://t.me/TAJGROUP_License_bot)
 
 <br>
 
@@ -196,7 +196,7 @@ Refresh token обновляется автоматически при подк�
 |---------|----------|--------|
 | 🖥 **Kiro Manager** | Мультиаккаунт, прокси, автопереключение, API | [GitHub](https://github.com/Khudoidod-dev/TAJGROUP-Kiro-Manager) |
 | ⚡ **Kiro Connector** | Быстрое подключение аккаунта | Вы здесь |
-| 🤖 **Бот** | Получение ключей и аккаунтов | [@tajgroupkirobot](https://t.me/tajgroupkirobot) |
+| 🤖 **Бот** | Получение ключей и аккаунтов | [@TAJGROUP_License_bot](https://t.me/TAJGROUP_License_bot) |
 | 🛒 **Магазин** | Покупка аккаунтов и подписок | [@tajgroup_shop_bot](https://t.me/tajgroup_shop_bot) |
 
 </div>
@@ -217,7 +217,7 @@ Refresh token обновляется автоматически при подк�
 | 📢 **Канал** | [@tajgroup_official](https://t.me/tajgroup_official) |
 | 💬 **Группа** | [@tajgroup_chat](https://t.me/tajgroup_chat) |
 | 🛟 **Поддержка** | [@tajgroup_ru](https://t.me/tajgroup_ru) |
-| 🤖 **Бот** | [@tajgroupkirobot](https://t.me/tajgroupkirobot) |
+| 🤖 **Бот** | [@TAJGROUP_License_bot](https://t.me/TAJGROUP_License_bot) |
 | 🛒 **Магазин** | [@tajgroup_shop_bot](https://t.me/tajgroup_shop_bot) |
 
 <br>
